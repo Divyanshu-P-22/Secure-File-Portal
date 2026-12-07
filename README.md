@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/23967129/README.md)
+
 # Secure File Portal – Flask Application
 
 A production-ready demonstration of secure file storage using Python Flask and AES-256 encryption.
